@@ -1,0 +1,1 @@
+{"Version":"2012-10-17","Statement":[{"Sid":"AllowUpdateAssumeRolePolicy","Effect":"Allow","Action":"iam:UpdateAssumeRolePolicy","Resource":"arn:aws:iam::805050704994:role/role-to-hijack"},{"Sid":"AllowAssumeAfterHijack","Effect":"Allow","Action":"sts:AssumeRole","Resource":"arn:aws:iam::805050704994:role/role-to-hijack"}]}

@@ -1,0 +1,15 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AllowSelfPolicyAttach",
+      "Effect": "Allow",
+      "Action": [
+        "iam:AttachUserPolicy",
+        "iam:ListAttachedUserPolicies",
+        "iam:GetUser"
+      ],
+      "Resource": "arn:aws:iam::805050704994:user/privesc-test-01"
+    }
+  ]
+}

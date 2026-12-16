@@ -1,0 +1,15 @@
+﻿{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AllowCreatePolicyVersionOnOwnPolicy",
+      "Effect": "Allow",
+      "Action": [
+        "iam:CreatePolicyVersion",
+        "iam:ListPolicyVersions",
+        "iam:GetPolicyVersion"
+      ],
+      "Resource": "arn:aws:iam::805050704994:policy/t1-attached"
+    }
+  ]
+}

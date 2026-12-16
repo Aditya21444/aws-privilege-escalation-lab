@@ -1,0 +1,20 @@
+﻿# Secrets / credentials
+*.csv
+.aws/
+*.pem
+*.key
+output.json
+
+# Raw log artifacts
+*.json.gz
+log*.json
+l1*.json
+l2*.json
+r1.json
+r2.json
+uslog*.json
+lambda-function.zip
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,16 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AllowSelfInlinePolicyPut",
+      "Effect": "Allow",
+      "Action": [
+        "iam:PutUserPolicy",
+        "iam:ListUserPolicies",
+        "iam:GetUserPolicy",
+        "iam:GetUser"
+      ],
+      "Resource": "arn:aws:iam::805050704994:user/privesc-test-02"
+    }
+  ]
+}

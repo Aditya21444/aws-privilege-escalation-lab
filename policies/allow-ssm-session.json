@@ -1,0 +1,13 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": "ssm:StartSession",
+      "Resource": [
+        "arn:aws:ec2:ap-south-1:805050704994:instance/i-0fce1af1aaa417130",
+        "arn:aws:ssm:ap-south-1:805050704994:document/SSM-SessionManagerRunShell"
+      ]
+    }
+  ]
+}

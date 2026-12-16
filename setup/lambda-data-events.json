@@ -1,0 +1,12 @@
+[
+  {
+    "ReadWriteType": "All",
+    "IncludeManagementEvents": true,
+    "DataResources": [
+      {
+        "Type": "AWS::Lambda::Function",
+        "Values": ["arn:aws:lambda"]
+      }
+    ]
+  }
+]
