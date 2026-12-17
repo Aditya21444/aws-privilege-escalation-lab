@@ -1,11 +1,11 @@
-﻿{
+{
   "Version": "2012-10-17",
   "Statement": [
     {
       "Sid": "AllowSetDefaultOnOwnPolicy",
       "Effect": "Allow",
-      "Action": "iam:SetDefaultPolicyVersion",
-      "Resource": "arn:aws:iam::805050704994:policy/t2-attached"
+      "Action": ["iam:SetDefaultPolicyVersion", "iam:ListPolicyVersions", "iam:GetPolicyVersion"],
+      "Resource": "arn:aws:iam::805050704994:policy/t2b-attached"
     }
   ]
 }

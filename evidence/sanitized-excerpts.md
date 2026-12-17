@@ -15,3 +15,5 @@ Raw `.json.gz` logs and credentials are excluded from git.
 ## #8 UpdateAssumeRolePolicy trust rewrite
 - Caller: `privesc-test-08`, Region prefix: `us-east-1`, batch `20261216T1330Z`
 - Trust rewritten to trust `privesc-test-08`; subsequent `AssumeRole` succeeded and temp creds were used to call `iam:ListUsers`.
+
+

@@ -16,3 +16,7 @@
 ## Logging
 - `RunInstances` confirmed in `ap-south-1` batch `20261216T0500Z`/`T0505Z`.
 - Metadata service fetches are not logged by CloudTrail; network reachability is a separate mitigation layer.
+
+## Remediation
+Scope `iam:PassRole` with an `iam:PassedToService` condition for EC2, and avoid attaching highly privileged instance profiles to instances launched by non-administrative principals. Restrict network reachability to instances (no public IP, restrictive security groups, IMDSv2 required) as a second layer of defense -- this lab's own result shows that network controls can block credential theft even when the IAM misconfiguration is present. Alert on `RunInstances` calls that attach an administrative instance profile.
+

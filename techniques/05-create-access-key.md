@@ -17,3 +17,7 @@ Low-priv user allowed `iam:CreateAccessKey` on a higher-priv user can mint crede
 ## Logging
 - IAM global -> `us-east-1` S3 prefix (`20261214T1430Z` batch).
 - Event shows caller `privesc-test-03`, victim in `requestParameters.userName`.
+
+## Remediation
+Scope `iam:CreateAccessKey` so a principal can only create keys for itself, never for another user. Alert whenever the `userIdentity` of a `CreateAccessKey` event differs from the `requestParameters.userName` it targets -- that mismatch is the signal of credential theft.
+

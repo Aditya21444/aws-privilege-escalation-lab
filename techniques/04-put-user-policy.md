@@ -17,3 +17,7 @@
 
 ## Logging
 - IAM global -> `us-east-1` S3 prefix (`20261214T0600Z` batch).
+
+## Remediation
+Avoid granting `iam:PutUserPolicy` (or `PutRolePolicy`) on a principal's own identity. Inline policies are harder to audit centrally than managed policies, so prefer managed policies plus a permission boundary. Alert on any inline policy document containing `"Action": "*"` or `"Resource": "*"`.
+

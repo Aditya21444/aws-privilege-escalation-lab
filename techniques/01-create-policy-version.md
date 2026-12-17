@@ -17,3 +17,7 @@ A principal with `iam:CreatePolicyVersion` on a policy attached to itself can cr
 ## Logging
 - IAM is global -> `us-east-1` S3 prefix.
 - Event: `CreatePolicyVersion`, request parameter `setAsDefault: true`.
+
+## Remediation
+Restrict `iam:CreatePolicyVersion` to trusted administrators on policies that grant meaningful access. Where a principal must manage its own policy's versions for automation purposes, scope the permission narrowly and alert on any `CreatePolicyVersion` call where `setAsDefault` is `true`.
+

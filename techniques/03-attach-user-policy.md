@@ -16,3 +16,7 @@
 
 ## Logging
 - `AttachUserPolicy` found in S3 trail (`ap-south-1` batch `20261213T1405Z`).
+
+## Remediation
+Avoid granting `iam:AttachUserPolicy` (or `AttachRolePolicy`) on a principal's own identity. Where self-management is required, use a permission boundary that caps the maximum attachable policy, and alert whenever `AttachUserPolicy` targets `AdministratorAccess` or another highly privileged policy.
+

@@ -1,11 +1,15 @@
-﻿{
+{
   "Version": "2012-10-17",
   "Statement": [
     {
-      "Sid": "RestrictiveCurrentVersion",
       "Effect": "Allow",
-      "Action": "iam:GetUser",
-      "Resource": "*"
+      "Action": [
+        "iam:GetUser",
+        "iam:SetDefaultPolicyVersion",
+        "iam:ListPolicyVersions",
+        "iam:GetPolicyVersion"
+      ],
+      "Resource": "arn:aws:iam::805050704994:policy/t2b-attached"
     }
   ]
 }
